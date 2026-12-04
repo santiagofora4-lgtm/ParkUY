@@ -1,0 +1,30 @@
+PARKUY 0.1 · PROTOTIPO BETA GRATUITO
+
+PUBLICAR EN NETLIFY
+1. Descomprimí el ZIP. Para una prueba rápida, subí la carpeta public a Netlify Drop (https://app.netlify.com/drop).
+2. También podés subir todos los archivos a un repositorio GitHub y vincularlo a Netlify. El archivo netlify.toml configura public como carpeta a publicar; no necesita comando de compilación.
+3. Abrí el enlace HTTPS en tu celular, habilitá GPS y elegí un destino. También podés elegir origen y destino manualmente. Desde el menú del navegador podés instalar la PWA.
+
+COMUNIDAD (OPCIONAL, NECESARIA PARA REPORTES COMPARTIDOS)
+1. Creá un proyecto gratuito de Supabase. En SQL Editor ejecutá supabase.sql.
+2. En Authentication, habilitá el proveedor Email y configurá Site URL y Redirect URLs con tu enlace HTTPS de Netlify.
+3. En public/config.js completá supabaseUrl y supabaseKey con la URL y la clave publishable (o anon) del proyecto. NUNCA uses la clave service_role.
+4. Volvé a publicar. Registrá dos cuentas y verificá con dos dispositivos la recepción de un reporte. Sin Supabase los reportes se guardan únicamente en el navegador.
+5. La moderación inicial se hace desde Table Editor. Antes de lanzar al público, implementá gestión de denuncias, política de privacidad, limpieza automática, correo de producción y controles adicionales de abuso.
+
+ALCANCE
+- Mapa OSM, GPS, buscador Photon bajo demanda, rutas OSRM con alternativas cuando existan, guía de voz básica, estacionamientos OSM por consulta Overpass, reportes de lugares libres/ocupados, incidentes y señalización. Todos los reportes caducan (15 min parking, 2 h resto). No se publican plazas ficticias.
+- La disponibilidad de parking no está confirmada por sensores. Los reportes cercanos son aproximados, no identifican una plaza individual. Los precios, carteles y restricciones no son exhaustivos.
+- No hay tráfico oficial en vivo, integración MTOP/intendencias, ocupación oficial, reservas, recálculo automático, navegación en segundo plano ni panel comercial. GPS y voz dependen del navegador y sus permisos. No manipular el celular conduciendo.
+- Los servidores públicos son recursos compartidos para pruebas de bajo volumen, sin SLA. Si crece el uso, hay que migrar a proveedores autorizados o infraestructura propia. No activar cobros ni sobreconsumo. Configuración de endpoints centralizada en config.js.
+- La PWA no descarga mapas para uso offline. El GPS se usa localmente; las búsquedas/rutas consultan servicios externos. Al publicar reportes se comparte el punto y detalle con otros usuarios.
+
+FUENTES Y CONDICIONES
+https://operations.osmfoundation.org/policies/tiles/
+https://github.com/komoot/photon
+https://routing.openstreetmap.de/about.html
+https://dev.overpass-api.de/overpass-doc/en/preface/commons.html
+https://supabase.com/pricing
+
+VERIFICACIÓN
+Se comprobó la sintaxis de JavaScript y la estructura de los archivos. Las APIs externas, permisos GPS, guía por voz y Supabase requieren pruebas reales en un navegador con internet y un proyecto configurado. No se certifica para navegación de seguridad crítica.
