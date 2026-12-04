@@ -2,3 +2,5 @@
 
 button.danger{background:#762f3a;color:#fff} #adminstatus{border-color:var(--green)}
 @media(max-width:760px){.mapbuttons{gap:5px}.mapbuttons button{min-height:38px;font-size:12px;padding:6px 10px}}
+
+.tabs{grid-template-columns:repeat(auto-fit,minmax(55px,1fr))}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stats .item{margin:0}.stats .item strong{font-size:24px;color:var(--green)}#adminstats{margin-top:12px}#adminparkform{display:grid;gap:10px}#adminsearch{display:flex;gap:6px}#adminusers .item strong{overflow-wrap:anywhere}.autonav{display:flex;align-items:center;gap:8px;margin:10px 0}.autonav input{width:auto;accent-color:var(--green)}
