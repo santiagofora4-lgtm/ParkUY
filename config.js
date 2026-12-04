@@ -1,1 +1,2 @@
-window.PARKUY = {supabaseUrl:'',supabaseKey:'', tileUrl:'https://tile.openstreetmap.org/{z}/{x}/{y}.png', geocoder:'https://photon.komoot.io/api/', router:'https://routing.openstreetmap.de/routed-car/route/v1/driving/', overpass:'https://overpass-api.de/api/interpreter'};
+window.PARKUY = {supabaseUrl:'NEXT_PUBLIC_SUPABASE_URL=https://eposudripswcuuqngqdv.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_HUHKuPqZoX-odH9mh4VTxw_gVQi45hN',supabaseKey:'sb_publishable_HUHKuPqZoX-odH9mh4VTxw_gVQi45hN', tileUrl:'https://tile.openstreetmap.org/{z}/{x}/{y}.png', geocoder:'https://photon.komoot.io/api/', router:'https://routing.openstreetmap.de/routed-car/route/v1/driving/', overpass:'https://overpass-api.de/api/interpreter'};
